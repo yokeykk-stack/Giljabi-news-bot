@@ -1,5 +1,5 @@
 {
   "status": "active",
-  "updatedAt": "2026-11-30T13:59:57Z",
+  "updatedAt": "2026-12-07T13:51:06Z",
   "purpose": "Prevent public scheduled workflows from being disabled after repository inactivity"
 }
